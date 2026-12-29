@@ -20,9 +20,8 @@ targeting high-yield sub-populations under a finite resource allocation cap.
 
 The study isolates **High-Value Customers (HVC)**, defined as
 subscribers with monthly recurring charges above the sample median:
-$$  
-\text{Monthly Recurring Charges}> 48.20
-$$This cohort is selected to study patterns of high-yield attrition.
+$$\text{Monthly Recurring Charges}> 48.20$$
+This cohort is selected to study patterns of high-yield attrition.
 
   
 
@@ -38,9 +37,9 @@ This feature captures technological obsolescence relative to the subscriber's re
   
 
  - #### Behavioral Drop-Off Ratios
-```
+
 $$\text{mou\\_drop\\_ratio} ,\\\text{rev\\_drop\\_ratio}$$
-```
+
 These features normalize short-term behavioral drop-offs against historical baselines.
 
   
