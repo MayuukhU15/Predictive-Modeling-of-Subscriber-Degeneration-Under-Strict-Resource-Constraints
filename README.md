@@ -59,9 +59,7 @@ These features normalize short-term behavioral drop-offs against historical base
 We formulate the retention campaign as a constrained resource-allocation problem in which intervention capacity is strictly capped at:
 
   
-$$
-\text{Intervention Capacity}\leq 15\times\text{N}
-$$
+$$\text{Intervention Capacity}\leq 15\times\text{N}$$
   
 Where (N) is the size of the high-value customer cohort.
 The empirical yield of targeted retention is evaluated under this capacity constraint.
@@ -79,9 +77,8 @@ $$\text{AUC} = 0.6917 $$
  - ### Targeting Precision
 
 At the strict **15% resource-capacity threshold**, with a cutoff score
-of: $$
-\text{Churn Score}\geq 0.6362
-$$the classification model achieves a targeting precision of **76.1%**, successfully isolating true-positive churners from false alarms.
+of: $$\text{Churn Score}\geq 0.6362$$
+the classification model achieves a targeting precision of **76.1%**, successfully isolating true-positive churners from false alarms.
 
   
 
@@ -95,9 +92,7 @@ Out of **4,864 active churners** in the validation set, the constrained model su
 
 Under a controlled sensitivity model consisting of a **25% intervention
 success rate** and a **66-month customer lifetime valuation**, the optimization yields a net economic return of:
-$$
-\boxed{\$121{,}371.82}
-$$
+$$\boxed{\$121{,}371.82}$$
 over baseline costs.
 
 
