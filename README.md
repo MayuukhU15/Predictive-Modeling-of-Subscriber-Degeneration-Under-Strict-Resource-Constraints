@@ -21,7 +21,7 @@ targeting high-yield sub-populations under a finite resource allocation cap.
 The study isolates **High-Value Customers (HVC)**, defined as
 subscribers with monthly recurring charges above the sample median:
 $$  
-`\text{Monthly Recurring Charges}`> 48.20
+\text{Monthly Recurring Charges}> 48.20
 $$This cohort is selected to study patterns of high-yield attrition.
 
   
@@ -31,7 +31,7 @@ $$This cohort is selected to study patterns of high-yield attrition.
  - #### Equipment-to-Tenure Ratio
 
 $$
-`\text{eqp\_tenure\_ratio}`=`\frac{\text{Handset Age}}{\text{Subscription Tenure}}`
+\text{eqp\_tenure\_ratio}=\frac{\text{Handset Age}}{\text{Subscription Tenure}}
 $$
 
 This feature captures technological obsolescence relative to the subscriber's relationship lifetime.
