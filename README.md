@@ -92,7 +92,7 @@ Out of **4,864 active churners** in the validation set, the constrained model su
 
 Under a controlled sensitivity model consisting of a **25% intervention
 success rate** and a **66-month customer lifetime valuation**, the optimization yields a net economic return of:
-$$\boxed{\$121{,}371.82}$$
+$$\$121{,}371.82$$
 over baseline costs.
 
 
