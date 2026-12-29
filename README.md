@@ -38,7 +38,7 @@ This feature captures technological obsolescence relative to the subscriber's re
 
  - #### Behavioral Drop-Off Ratios
 
-$$\text{mou\\_drop\\_ratio} ,\\\text{rev\\_drop\\_ratio}$$
+$$\text{mou\\_drop\\_ratio} , \text{rev\\_drop\\_ratio}$$
 
 These features normalize short-term behavioral drop-offs against historical baselines.
 
