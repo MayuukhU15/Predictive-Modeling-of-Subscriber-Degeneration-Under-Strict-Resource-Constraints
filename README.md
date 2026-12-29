@@ -29,9 +29,9 @@ $$This cohort is selected to study patterns of high-yield attrition.
  - ### Feature Synthesis
 	 - We design and evaluate custom physical and behavioral interaction terms.
  - #### Equipment-to-Tenure Ratio
-```
+
 $$\text{eqp\\_tenure\\_ratio}=\frac{\text{Handset Age}}{\text{Subscription Tenure}}$$
-```
+
 
 This feature captures technological obsolescence relative to the subscriber's relationship lifetime.
 
