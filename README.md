@@ -30,9 +30,7 @@ $$This cohort is selected to study patterns of high-yield attrition.
 	 - We design and evaluate custom physical and behavioral interaction terms.
  - #### Equipment-to-Tenure Ratio
 
-$$
-\text{eqp\_tenure\_ratio}=\frac{\text{Handset Age}}{\text{Subscription Tenure}}
-$$
+$$\text{eqp\_tenure\_ratio}=\frac{\text{Handset Age}}{\text{Subscription Tenure}}$$
 
 This feature captures technological obsolescence relative to the subscriber's relationship lifetime.
 
@@ -40,9 +38,7 @@ This feature captures technological obsolescence relative to the subscriber's re
 
  - #### Behavioral Drop-Off Ratios
 
-$$
-\text{mou\_drop\_ratio} ,\\\text{rev\_drop\_ratio}
-$$
+$$\text{mou\_drop\_ratio} ,\\\text{rev\_drop\_ratio}$$
 
 These features normalize short-term behavioral drop-offs against historical baselines.
 
