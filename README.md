@@ -95,3 +95,7 @@ over baseline costs.
 ## Summary
  
 This research evaluates subscriber churn prediction as a budget-constrained retention targeting problem. By focusing on high-value customers, synthesizing equipment and behavioral features, and limiting intervention capacity to 15% of the cohort, the framework quantifies both model performance and estimated economic impact.
+
+
+## Dataset url
+https://www.kaggle.com/datasets/mayuukhupadhyay/telecom-churn-dataset
